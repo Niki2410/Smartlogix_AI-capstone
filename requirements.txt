@@ -1,0 +1,11 @@
+streamlit
+psycopg2-binary
+pandas
+numpy
+python-dotenv
+sqlalchemy
+google-generativeai
+boto3
+scikit-learn
+ortools
+ultralytics
